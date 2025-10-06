@@ -453,13 +453,5 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para de
 
 ## 👨‍💻 Autor
 
-[Seu Nome] - [seu.email@exemplo.com]
-
-## 🙏 Agradecimentos
-
-- PyTorch por um framework incrível de deep learning
-- OpenCV por processamento de imagens robusto
-- FastAPI por uma API moderna e rápida
-- Streamlit por dashboards interativos
-- A comunidade open source por todos os modelos pré-treinados
+[CauanHP]
 
